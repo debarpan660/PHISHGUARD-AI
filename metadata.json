@@ -1,0 +1,6 @@
+{
+  "name": "PHISHGUARD AI",
+  "description": "Intelligent Phishing URL and Message Detection System with local heuristic analysis and VirusTotal API v3 threat intelligence integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
